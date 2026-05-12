@@ -18,7 +18,7 @@
         <h1>Your spending data should stay yours.</h1>
         <p class="lede">
           This Privacy Policy explains what PocketPetal collects and how it is used.
-          Last updated April 24, 2026.
+          Last updated May 12, 2026.
         </p>
       </section>
 
@@ -28,10 +28,32 @@
           <p>PocketPetal may collect the information you provide while using the app, including:</p>
           <ul>
             <li>Account information, such as your email address, display name, and profile image from sign-in.</li>
-            <li>Transactions, categories, notes, merchants, dates, budgets, and recurring entry preferences.</li>
+            <li>Transactions, categories, notes, merchants, dates, budgets, category targets, and recurring entry preferences.</li>
             <li>Family group data, including group names, invite codes, member roles, and shared budget activity.</li>
             <li>Subscription status and purchase metadata from the billing provider.</li>
           </ul>
+        </article>
+
+        <article class="card">
+          <h2>Local Mode</h2>
+          <p>
+            PocketPetal can be used without signing in. In local mode, personal budget data is stored on your device.
+            Local personal data is encrypted before it is saved in app storage when native secure storage is available.
+          </p>
+          <p>
+            If you create a backup or CSV export, PocketPetal asks you to choose where to save it. Files saved outside
+            the app are controlled by you and are no longer protected by PocketPetal app storage.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Cloud Sync</h2>
+          <p>
+            If you sign in and enable cloud mode, PocketPetal syncs your budget data to Supabase so it can be restored
+            and used across devices. Local data created before sign-in may be uploaded after cloud sync is selected.
+            Signed-in changes, including recurring rules, generated recurring entries, and category targets, may sync
+            automatically.
+          </p>
         </article>
 
         <article class="card">
@@ -58,14 +80,16 @@
           <p>
             The app includes options to export data, leave a group, restore purchases, and request account deletion.
             Deleting your account removes app data associated with your user account where technically possible.
+            Backup and export files that you saved outside the app remain under your control.
           </p>
         </article>
 
         <article class="card">
           <h2>Security</h2>
           <p>
-            PocketPetal uses Supabase authentication, row-level database policies, and platform billing tools.
-            No system is perfect, so please avoid putting highly sensitive information in free-text notes.
+            PocketPetal uses local encryption for app-stored personal data when native secure storage is available,
+            Supabase authentication, row-level database policies, and platform billing tools. No system is perfect,
+            so please avoid putting highly sensitive information in free-text notes.
           </p>
         </article>
 
@@ -84,4 +108,3 @@
     </footer>
   </body>
 </html>
-
